@@ -1,0 +1,1 @@
+{"description":"The funniest thing a talking elevator would say, in its own voice, written for make.fun's \"What the Elevator Would Say\" bounty.","license":"MIT","main":"main.ts","name":"what-the-elevator-would-say","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
